@@ -1,0 +1,282 @@
+/* --- RESET GENERAL --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    background-color: #f3f4f6;
+    color: #1f2937;
+    padding-bottom: 40px;
+}
+
+/* --- HEADER --- */
+.main-header {
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    position: sticky; /* Se queda fijo arriba al hacer scroll */
+    top: 0;
+    z-index: 100;
+    margin-bottom: 30px;
+}
+
+.header-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.3rem;
+    color: #4f46e5;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #6b7280;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: #4f46e5;
+}
+
+/* --- CONTENEDOR LAYOUT (Flexbox) --- */
+.profile-layout {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    gap: 25px; /* Espacio entre MAIN y ASIDE */
+}
+
+/* --- MAIN (65% del ancho) --- */
+.profile-main {
+    flex: 2; /* Toma más espacio */
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Tarjeta Principal */
+.profile-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.profile-banner {
+    background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+    height: 160px;
+}
+
+/* Foto de Perfil con Posicionamiento */
+.profile-avatar-wrapper {
+    position: absolute;
+    top: 100px;
+    left: 30px;
+}
+
+.profile-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%; /* Bordes redondos en imagen */
+    border: 5px solid #ffffff;
+    object-fit: cover;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Información del Perfil */
+.profile-info {
+    padding: 80px 30px 30px 30px; /* Padding superior alto por la foto flotante */
+}
+
+.profile-info h2 {
+    font-size: 1.6rem;
+    color: #111827;
+}
+
+.headline {
+    color: #4f46e5;
+    font-weight: 500;
+    margin-top: 4px;
+}
+
+.location {
+    color: #6b7280;
+    font-size: 0.9rem;
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* Botones e Interactividad */
+.profile-actions {
+    margin-top: 20px;
+    display: flex;
+    gap: 12px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background-color: #4f46e5;
+    color: white;
+    box-shadow: 0 2px 4px rgba(79, 70, 229, 0.2);
+}
+
+.btn-primary:hover {
+    background-color: #4338ca;
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background-color: #f3f4f6;
+    color: #374151;
+}
+
+.btn-secondary:hover {
+    background-color: #e5e7eb;
+    transform: translateY(-1px);
+}
+
+/* Bloque Acerca de Mí */
+.info-section {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.info-section h3 {
+    margin-bottom: 12px;
+    color: #111827;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.info-section p {
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+/* --- ASIDE (35% del ancho) --- */
+.profile-aside {
+    flex: 1; /* Toma menos espacio */
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.aside-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.aside-card h3 {
+    font-size: 1.1rem;
+    color: #111827;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Elementos de Estadísticas */
+.stat-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    font-size: 0.9rem;
+    color: #4b5563;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.stat-item:last-child {
+    border-bottom: none;
+}
+
+.stat-number {
+    color: #4f46e5;
+}
+
+/* Enlaces Sociales */
+.social-links {
+    list-style: none;
+}
+
+.social-links li {
+    margin-bottom: 10px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #4b5563;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px;
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.social-links a:hover {
+    background-color: #f3f4f6;
+    color: #4f46e5;
+}
+
+/* --- RESPONSIVE DESIGN (Para móviles) --- */
+@media (max-width: 768px) {
+    .profile-layout {
+        flex-direction: column; /* Apila el Aside debajo del Main */
+    }
+    
+    .profile-avatar-wrapper {
+        left: 50%;
+        transform: translateX(-50%); /* Centra la foto en móviles */
+    }
+    
+    .profile-info {
+        text-align: center;
+        padding-top: 90px;
+    }
+    
+    .profile-actions {
+        justify-content: center;
+    }
+}
